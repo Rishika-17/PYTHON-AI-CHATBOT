@@ -75,3 +75,5 @@ def chat(request: ChatRequest):
     )
 
     return {"response": response.text}
+
+    # Project deployed successfully using GitHub and Render
